@@ -1,0 +1,9 @@
+{
+  "appId": "com.saanjh.app",
+  "appName": "Saanjh",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_saanjh", "iconColor": "#1F6E5E" }
+  }
+}
